@@ -1,0 +1,20 @@
+[
+  {
+    "id": "inq-1796805539171-e643fe",
+    "fullName": "Alex Rivera",
+    "email": "alex@example.com",
+    "category": "Video & Reels",
+    "budget": "Under $500",
+    "description": "Scope: Video & Reels | Mood & Pacing: High-Energy Cuts | Timeline: Within 72 Hours | Budget: Under $500",
+    "receivedAt": "2026-12-09T08:38:59.171Z"
+  },
+  {
+    "id": "inq-1796739461606-f9e9d3",
+    "fullName": "Aarav Studio",
+    "email": "aarav@studio.example",
+    "category": "Cinematic Video & Reels, Other: 3D title animation opener",
+    "budget": "$1,500 – $4,000",
+    "description": "Scope: Cinematic Video & Reels, Other: 3D title animation opener | Mood & Pacing: Atmospheric & Cinematic, Minimal & Architectural | Timeline: 1 – 2 Weeks | Budget: $1,500 – $4,000",
+    "receivedAt": "2026-12-08T14:17:41.606Z"
+  }
+]

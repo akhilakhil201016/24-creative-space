@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight-navy: #061426;
+  --color-deep-ocean: #103B70;
+  --color-electric-blue: #087BCB;
+  --color-neon-blue: #35B9FF;
+  --color-ice-blue: #A5DFFF;
+  --color-soft-white: #F5FAFF;
+
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #061426;
+    color: #F5FAFF;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #061426;
+    color: #F5FAFF;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  h1, h2, h3, h4, h5, h6, p, span, label, figcaption {
+    cursor: default;
+  }
+
+  a[href], a[href] *, button, button * {
+    cursor: pointer;
+  }
+
+  input, textarea, select, [contenteditable="true"] {
+    cursor: text;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #061426;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #103B70;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #087BCB;
+}
+
+/* Marquee subtle filmstrip ribbon */
+@keyframes studio-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-studio-marquee {
+  animation: studio-marquee 32s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-studio-marquee {
+    animation: none;
+  }
+}
+
+/* Stop background marquee & ambient CSS motion when a workspace card / modal is selected */
+[data-background-paused='true'] .animate-studio-marquee {
+  animation-play-state: paused !important;
+}
+
+/* Circular cursor color-reveal stage (applies alternate text & button colors strictly inside 120px circle clip-path) */
+[data-cursor-reveal-stage='true'] [data-reveal-kind='text-to-accent'] {
+  color: #ff4522 !important;
+}
+
+[data-cursor-reveal-stage='true'] [data-reveal-kind='text-to-accent'] span[class*='35B9FF'] {
+  color: #f5faff !important;
+}
+
+[data-cursor-reveal-stage='true'] [data-reveal-kind='accent-to-white'] {
+  color: #ff4522 !important;
+}
+
+[data-cursor-reveal-stage='true'] [data-reveal-kind='dark-to-blue'] {
+  color: #e03414 !important;
+}
+
+[data-cursor-reveal-stage='true'] [data-reveal-kind='nav-link'] {
+  color: #ff4522 !important;
+}
+
+[data-cursor-reveal-stage='true'] [data-reveal-kind='btn-solid-blue'] {
+  background-color: #f5faff !important;
+  border-color: #ff4522 !important;
+  color: #061426 !important;
+}
+
+[data-cursor-reveal-stage='true'] [data-reveal-kind='btn-solid-blue'] * {
+  color: #061426 !important;
+}
+
+[data-cursor-reveal-stage='true'] [data-reveal-kind='btn-dark-outline'] {
+  background-color: #ff4522 !important;
+  border-color: #ff4522 !important;
+  color: #061426 !important;
+}
+
+[data-cursor-reveal-stage='true'] [data-reveal-kind='btn-dark-outline'] * {
+  color: #061426 !important;
+  border-color: #061426 !important;
+}
+
+[data-cursor-reveal-stage='true'] [data-reveal-kind='btn-dark-outline'] [data-quiz-keycap='true'],
+[data-cursor-reveal-stage='true'] [data-reveal-kind='btn-solid-blue'] [data-quiz-keycap='true'] {
+  background-color: #061426 !important;
+  border-color: #061426 !important;
+  color: #ff4522 !important;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "24 Creative Space",
+  "description": "Futuristic cinematic portfolio for 24 Creative Space — video editing, filmmaking, graphic design, and visual storytelling. We Create. You Imagine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
